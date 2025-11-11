@@ -1,6 +1,3 @@
-#######################################################
-# "Asynchronous Predictive Counterfactual Regret Minimization+ Algorithm in Solving Extensive-Form Games" 
-#######################################################
 
 import LiteEFG
 
